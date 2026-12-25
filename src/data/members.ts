@@ -443,10 +443,19 @@ export const members: readonly MemberProfile[] = [
     photo: gaoYuanPhoto,
     graduationYear: 2026,
     order: 12,
-    organization: {
-      nameLocaleKey: 'poizon',
-      logo: poizonLogo,
-    },
+    careerPath: [
+      {
+        id: 'poizon',
+        labelLocaleKey: 'organizations.poizon',
+        logo: poizonLogo,
+      },
+      {
+        id: 'netease-games',
+        labelLocaleKey: 'organizations.neteaseGames',
+        logo: neteaseGamesLogo,
+        current: true,
+      },
+    ],
   },
   {
     id: 'yike-huang',
